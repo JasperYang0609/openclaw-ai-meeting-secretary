@@ -1,5 +1,18 @@
 # OpenClaw AI Meeting Secretary
 
+## 客戶直接安裝 · install-2026.12.21
+
+在要使用的 OpenClaw 工作區安裝（需 Git，工具腳本使用 Python 3）。先核對來源，以下兩行分別為安裝和檢查：
+
+```sh
+openclaw skills install git:JasperYang0609/openclaw-ai-meeting-secretary@install-2026.12.21
+openclaw skills info ai-meeting-secretary
+```
+
+`skills info` 應顯示可用且來源為目前工作區。若已有同名技能，先停下來備份原目錄與設定，再由管理員確認升級；不要強制覆蓋。Git 版不會自動追蹤新版本。
+
+新對話可說：「請啟動會議秘書的首次設定，只檢查範例，不上傳資料。」錄音轉寫、Notion、Discord 和選用的 Gemini 索引需分別確認權限，安裝不代表已連線。請勿把金鑰貼在聊天裡。
+
 A customer-neutral OpenClaw Skill and validator toolkit for turning meeting recordings into traceable meeting records and human-confirmed action items.
 
 It is designed for teams that use Discord for workflow notifications and Notion for meeting collaboration. The Skill defines the required local transcript, approved AI section, confirmation receipt, and optional RAG gates that an OpenClaw agent must enforce with the organization's configured tools.
@@ -46,7 +59,7 @@ ai-meeting-secretary/
     └── validate_onboarding_config.py
 ```
 
-## Install
+## Alternative installers (choose one method only)
 
 Install the Skill folder with a compatible Agent Skills installer:
 
